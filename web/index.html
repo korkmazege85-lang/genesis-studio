@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="genesis" content="__KEY__">
+<title>GENESIS • İris</title><link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/ui.css"><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body>
+<header><div class="brand"><img alt="" src="/logo.svg">GENESIS</div>
+<a href="/" style="color:var(--accent);text-decoration:none">← Karakterler</a><div class="crumb"><i data-i="FolderOpen"></i> Atölye <i data-i="ChevronRight"></i><b>İris</b><span class="tag" id="vers"></span></div>
+<div class="push"></div><span id="link"><em></em><span>Yerel oturum</span></span>
+<button id="import" title="Blender'da kaydettiğin çalışma kopyasını içe al"><i data-i="FolderSync"></i><span>Kopyayı al</span></button>
+<button id="open" class="light"><i data-i="Box"></i><span>Blender’da aç</span><i data-i="ArrowUpRight"></i></button></header>
+<div class="workspace">
+<nav><button data-page="studio" class="on" title="3D çalışma alanı"><i data-i="Boxes"></i></button>
+<button data-page="history" title="Sürüm geçmişi"><i data-i="History"></i></button>
+<button data-page="memory" title="Proje hafızası"><i data-i="BookOpen"></i></button>
+<button data-page="tests" title="Doğrulama"><i data-i="ScanLine"></i></button>
+<div class="push"></div><button data-page="help" title="Kullanım"><i data-i="CircleHelp"></i></button></nav>
+<section class="tree"><h2>Sahne <span class="tag" id="count"></span><div class="push"></div><button id="showAll" title="Tüm parçaları göster"><i data-i="Eye"></i></button></h2>
+<label class="search"><i data-i="Search"></i><input id="filter" autocomplete="off" placeholder="Parça ara" aria-label="Parça ara"></label>
+<div id="parts"></div>
+<div class="source"><i data-i="Box"></i><div><b>Blender <span id="blver"></span></b><small>Yerel dosya bağlantısı</small></div></div></section>
+<main>
+<div id="stage">
+<div class="viewport"><canvas id="view"></canvas></div>
+<div class="overlay top"><div class="buttons" id="angles"><button class="active" data-cam="persp">Perspektif</button><button data-cam="top">Üst</button><button data-cam="front">Ön</button></div><div class="push"></div>
+<div class="buttons"><button id="wire" title="Tel kafes"><i data-i="Pentagon"></i></button><button id="explode" title="Parçaları ayır • yalnız görünüm"><i data-i="Layers"></i></button><button id="home" title="Görünümü sıfırla"><i data-i="Scan"></i></button><button id="full" title="Görünümü genişlet"><i data-i="Maximize"></i></button></div></div>
+<div class="overlay bottom"><div id="stats"></div><div class="push"></div><canvas id="axes" width="158" height="158"></canvas></div>
+<div class="flag" hidden id="flag"></div>
+<div id="comparison" hidden><button id="before"></button><button id="after"></button></div>
+<div id="busy">Sahne okunuyor…</div></div>
+<div id="timeline"><h3><i data-i="History"></i> Son işlemler <div class="push"></div><button data-page="history">Tüm geçmiş <i data-i="ArrowRight"></i></button></h3><div id="recent"></div></div>
+</main>
+<aside><h2>Özellikler <div class="push"></div><i data-i="SlidersHorizontal"></i></h2>
+<div class="border"><div id="identity"></div><div id="dimensions"></div></div>
+<div class="border">
+<h3><i data-i="Move3d"></i> Konum <div class="push"></div><small> Dünya · mm </small></h3>
+<div id="coords"></div>
+<label class="control" for="delta">Z hareketi <span>mm</span></label>
+<div class="step"><button id="minus" title="0,1 mm azalt"><i data-i="Minus"></i></button><input id="delta" inputmode="decimal" autocomplete="off" value="0,4" aria-label="Z hareketi, milimetre"><button id="plus" title="0,1 mm artır"><i data-i="Plus"></i></button></div>
+<div class="line"><button id="preview"><i data-i="Eye"></i> Önizle</button><button id="apply" class="primary" disabled><i data-i="Check"></i> Uygula</button></div>
+<small id="hint"></small>
+</div>
+<div class="border"><h3><i data-i="Component"></i> Komşuluk</h3><div id="neighbor"></div></div>
+<div id="checkarea" class="border"></div>
+<div class="push"></div>
+<div class="last"><button id="undo"><i data-i="Undo2"></i> Önceki sürüme dön</button></div>
+</aside></div>
+<footer><span><em></em><b id="footv">İris</b></span><span id="status">Hazırlanıyor</span><div class="push"></div><span class="hide">Sol tuş · Döndür &nbsp;&nbsp; Sağ tuş · Kaydır &nbsp;&nbsp; Tekerlek · Yakınlaştır</span><span>v0.2.0</span></footer>
+<dialog id="modal"><h2><span id="title"></span><div class="push"></div><button id="close" title="Kapat"><i data-i="X"></i></button></h2><article></article></dialog><div id="toast" hidden></div>
+</body></html>
+

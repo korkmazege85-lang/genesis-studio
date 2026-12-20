@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="tr"><head>
+<meta charset="utf-8"><meta name="genesis" content="__KEY__"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GENESIS · Karakter atölyesi</title>
+<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/lab.css"><script defer src="/lab.js"></script>
+</head>
+<body>
+<header>
+<strong class="brand"><img src="/logo.svg" alt="">GENESIS</strong>
+<div class="path"><i data-ic="Boxes"></i> Atölye <i data-ic="ChevronRight"></i> <b>Karakterler</b></div>
+<span class="grow"></span><a href="/iris" title="İris ve deneyler"><i data-ic="Aperture"></i>İris</a>
+<button id="jobs"><i data-ic="Workflow"></i>Ajanlar</button><button id="research"><i data-ic="Globe"></i>Araştır</button>
+<button id="memory"><i data-ic="BookOpen"></i>Hafıza</button>
+<button class="primary" id="new"><i data-ic="Plus"></i>Model ekle</button>
+</header>
+<div class="work">
+<aside class="tree">
+<div class="section"><h2><i data-ic="FolderOpen"></i> Kütüphane <span class="grow"></span><small id="qty"></small></h2><div id="models"></div></div>
+<div class="section truncate">
+<h2><i data-ic="Layers"></i> Yüzeyler <span class="grow"></span><button class="icon" id="reset" title="Gizlenenleri göster"><i data-ic="Eye"></i></button></h2>
+<label class="search"><i data-ic="Search"></i><input placeholder="Göz, yüz, saç…" id="query" aria-label="Yüzey ara"></label>
+<div id="parts"></div></div>
+<button id="blender"><i data-ic="Box"></i>Blender kopyaları<i data-ic="ArrowUpRight"></i></button>
+</aside>
+<main>
+<div id="stage">
+<canvas id="canvas" aria-label="3B karakter. Döndürmek için sürükleyin. Nokta seçmek için tıklayın."></canvas>
+<div class="bar">
+<div class="cluster" id="views"><button data-mode="color" title="Malzeme"><i data-ic="Palette"></i>Renk</button><button data-mode="clay" title="Dokusuz geometri"><i data-ic="Circle"></i>Kil</button><button data-mode="wire" title="Tel kafes"><i data-ic="Pentagon"></i>Tel</button><button data-mode="skeleton" title="İskeleti göster"><i data-ic="Bone"></i>Rig</button></div>
+<span class="grow"></span>
+<div class="cluster"><button id="face" title="Yüz ve gözlere odaklan"><i data-ic="ScanFace"></i>Yüz</button><button id="isolate" title="Seçili yüzeyi ayır"><i data-ic="Focus"></i>Ayır</button><button id="home" title="Bütün modeli göster"><i data-ic="Scan"></i></button><button id="maximize" title="Geniş görünüm"><i data-ic="Maximize"></i></button></div>
+</div>
+<div class="lower"><div id="identity"></div><span class="grow"></span><div class="cluster" id="camera"><button data-angle="0">Ön</button><button data-angle="45">45°</button><button data-angle="90">Yan</button><button data-angle="180">Arka</button><button data-angle="top">Üst</button></div></div>
+<div id="empty" hidden><img src="/logo.svg" alt=""><h1>İlk modelini ekle</h1><p>Bir GLB veya Blender dosyasını buraya bırak.</p><button class="primary" id="start">Dosya seç</button></div>
+<div id="busy">Kütüphane okunuyor…</div>
+</div>
+<div class="timeline">
+<div class="controls"><button class="icon" id="play" aria-label="Oynat veya durdur"><i data-ic="Play"></i></button>
+<select id="clips" aria-label="Animasyon klibi"></select><input type="range" min="0" max="1" step="0.001" value="0" id="scrub" aria-label="Klip zamanı">
+<output id="duration"></output><button id="capture" title="Şu anki açı veya dokuz görünüm kaydet"><i data-ic="Camera"></i></button></div>
+<div id="clipnote"></div>
+</div>
+</main>
+<aside class="inspect">
+<div id="tabs"><button data-tab="probe">İncele</button><button data-tab="edit">Düzenle</button><button data-tab="compare">Kıyasla</button></div>
+<article id="panel"></article>
+</aside>
+</div>
+<footer><span id="status"><i class="dot"></i> Yerel oturum</span><span id="hint">Sol tuşla döndür · Sağ tuşla kaydır · Tıklayarak nokta seç</span><span class="grow"></span><span id="size"></span><span>GENESIS 0.2</span></footer>
+<dialog id="dialog"><div class="dialogtitle"><h2 id="title"></h2><span class="grow"></span><button class="icon" id="close" aria-label="Kapat"><i data-ic="X"></i></button></div><article id="content"></article></dialog>
+<div id="toast" role="status" hidden></div>
+</body></html>

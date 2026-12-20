@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local settings, logs, and application state
+.env
+.env.*
+*.log
+studio/
+work/
+outputs/
+
+# Dependencies
+node_modules/
+
+# User models, databases, and generated media
+*.sqlite
+*.sqlite3
+*.db
+*.blend
+*.glb
+*.gltf
+*.fbx
+*.obj
+*.stl
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+
+# Operating system files
+Thumbs.db
+.DS_Store
