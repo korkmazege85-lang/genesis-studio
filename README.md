@@ -14,6 +14,16 @@ GENESIS Studio is an early-stage Windows application built around Blender. It pr
 
 This is not a full character-generation, automatic-rigging, or multi-view reconstruction system. GLB editing is limited to supported static assets; animation, modifiers, and complex materials are not fully preserved by every workflow.
 
+## Screenshots and sample model
+
+The screenshots show GENESIS Studio running with its Iris scene and an AI-generated character model:
+
+![GENESIS Studio running with the Iris scene](assets/screenshots/iris-workspace.png)
+
+![AI-generated character model from nine views](assets/screenshots/ayra-views.png)
+
+The full render is in `assets/renders/ayra.png`. An editable Blender sample is available at [`assets/models/ayra.blend`](assets/models/ayra.blend). These are AI-generated project assets; no downloaded third-party character model is included. See [ASSETS.md](ASSETS.md) for details.
+
 ## Requirements
 
 - Windows 10 or later
@@ -35,7 +45,7 @@ python -B -X utf8 studio.py
 
 Alternatively, double-click `Start.pyw` or `GENESIS.cmd` after installing the dependencies into the Python installation used by the launcher.
 
-The app serves its interface locally and opens it in Chrome or Edge. It stores its library, revisions, and notes under `studio/`; those files are intentionally excluded from version control. Add your own GLB or Blender files from inside the app. No sample character models are included.
+The app serves its interface locally and opens it in Chrome or Edge. It stores its library, revisions, and notes under `studio/`; those files are intentionally excluded from version control. Add your own GLB or Blender files from inside the app.
 
 ## Tests
 
@@ -60,7 +70,7 @@ Third-party bundle licenses are included in `web/`.
 
 ## Privacy and safe use
 
-- Local models, databases, snapshots, logs, and generated media should stay out of public commits. The `.gitignore` excludes common local state and 3D asset formats by default.
+- Private models, databases, snapshots, logs, and generated media should stay out of public commits. Only the demo assets listed in [ASSETS.md](ASSETS.md) are included; `.gitignore` excludes local state and common 3D asset formats by default.
 - The optional research feature makes outbound requests when used. The optional agent bridge sends only the task and files selected for that task to the configured provider. Review data before using either feature.
 - The MCP server uses stdio and does not open a network port. Its default tools are read-only; enabling write tools can create local revisions.
 - Only import files you trust. Keep backups before editing valuable assets.
