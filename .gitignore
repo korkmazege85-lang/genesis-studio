@@ -33,6 +33,10 @@ node_modules/
 *.webp
 *.zip
 
+# Curated, metadata-scrubbed public development archive
+!development/
+!development/**
+
 # Operating system files
 Thumbs.db
 .DS_Store
